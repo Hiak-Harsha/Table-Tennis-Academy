@@ -192,3 +192,9 @@ For detailed disaster recovery and rollback guidelines, consult [ROLLBACK.md](RO
 ---
 
 © 2026 Table Tennis Academy. Engineered for Champions.
+
+---
+
+## 📜 License
+
+MIT License — see [LICENSE](LICENSE) for details.
